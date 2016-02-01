@@ -1,0 +1,21 @@
+>A value for the <b>headline</b> field is required.
+
+<h2>Instructions:</h2>
+Download your working Blogger template.<br/> 
+Create a new copy for editing.<br/>
+Open the new copy with a text editor and search for all instances of class='post-title entry-title'<br/>
+
+The code should appear in two places.
+
+<b> Original code:</b>
+~~~
+    <h3 class='post-title entry-title' itemprop='name'>
+~~~
+
+<b>Finished code:</b>
+~~~
+    <h3 class='post-title entry-title' itemprop='headline'>
+~~~
+
+
+Save and upload your new Template and test again with the [Structured Data Testing Tool](https://developers.google.com/structured-data/testing-tool/)
