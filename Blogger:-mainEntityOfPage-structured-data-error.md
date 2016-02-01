@@ -5,7 +5,7 @@ Download your working Blogger template.<br/>
 Create a new copy for editing.<br/>
 Open the new copy with a text editor. 
 
-New code should appear in two places.
+New code should appear in two places (within the post includable and the mobile-post includable).
 
 <b> Original code:</b>
 ~~~
