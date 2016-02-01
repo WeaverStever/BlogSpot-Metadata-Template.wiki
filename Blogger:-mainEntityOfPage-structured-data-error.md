@@ -37,7 +37,7 @@ End Commented code -->
      <meta expr:itemid='data:post.link ? data:post.link : data:post.url' itemType='https://schema.org/WebPage' itemprop='mainEntityOfPage' itemscope='itemscope'/>
 ~~~
 
-<h5>Explaination:</h5>
+<h5>Explanation:</h5>
 The code adds [WebPage](https://schema.org/WebPage) to the schema because it contains the [mainEntityOfPage](https://schema.org/mainEntityOfPage) property. In turn, the blogPosting's post.link and post.url attributes are associated with the mainEntityOfPage.
 
 Save and upload your new Template and test again with the [Structured Data Testing Tool](https://developers.google.com/structured-data/testing-tool/)
