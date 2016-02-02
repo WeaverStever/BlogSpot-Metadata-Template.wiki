@@ -56,6 +56,8 @@ image.width (required) 	Number 	The width of the image, in pixels. Images should
 
 ***No testing has been done with this code included in the mobile-post includable section. However, a quick test of Blogger's "Simple" template without any modification reports "All good" for the mobile version.
 ~~~
+To view the mobile version of your blog add /?m=1 to the address.
+
    http://myBlogSpotblog.blogspot.com/?m=1 
 ~~~
 
