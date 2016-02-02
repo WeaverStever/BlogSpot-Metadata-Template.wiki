@@ -24,7 +24,7 @@ In the case of [thumbnailUrl](https://schema.org/thumbnailUrl) property, change 
           </b:if>
 ~~~
 
-<i>However, if an image is fully described as an [ImageObject](https://schema.org/ImageObject) the property would likely be [image](https://schema.org/image) (itemprop='image') rather than url.</i>  
+<i>However, if an image is fully described as an [ImageObject](https://schema.org/ImageObject) the property would likely be [image](https://schema.org/image) (itemprop='image') rather than [url](https://schema.org/url).</i>  
 
 
 Save and upload your new Template and test again with the [Structured Data Testing Tool](https://developers.google.com/structured-data/testing-tool/)
