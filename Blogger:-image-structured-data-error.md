@@ -34,7 +34,7 @@ End Commented code -->
 ~~~
 
 <h5>Explanation:</h5>
-This exception is thrown when an image is included in a blogPosting. In other words, firstImageUrl examines the blog-article for the first image on the page for use with [Rich Snippets](https://developers.google.com/structured-data/rich-snippets/?hl=en).
+An exception is thrown when an image is included in a blogPosting without the schema.org/ImageObject wrapper. In other words, firstImageUrl examines the blog-article for the first image on the page for use with [Rich Snippets](https://developers.google.com/structured-data/rich-snippets/?hl=en) for display on search engines and social media.  
 
 <b>Additionally, Google states:</b>
 ~~~
