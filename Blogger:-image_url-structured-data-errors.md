@@ -9,7 +9,7 @@ Open the new copy with a text editor and search for all instances of itemprop='i
 
 The property, image_url, is not found in the [Schema](https://schema.org)
 
-In the case of [thumbnailUrl](https://schema.org/thumbnailUrl) property, change <b>image_url</b> to <b>URL</b>  -- (Case sensitive)
+In the case of [thumbnailUrl](https://schema.org/thumbnailUrl) property, change <b>image_url</b> to <b>url</b>
 
 <b> Original code:</b>
 ~~~
@@ -20,11 +20,11 @@ In the case of [thumbnailUrl](https://schema.org/thumbnailUrl) property, change 
 <b>Finished code:</b>
 ~~~
           <b:if cond='data:post.thumbnailUrl'>
-            <meta expr:content='data:post.thumbnailUrl' itemprop='URL'/>
+            <meta expr:content='data:post.thumbnailUrl' itemprop='url'/>
           </b:if>
 ~~~
 
-<i>However, if an image is fully described as an [ImageObject](https://schema.org/ImageObject) the property would likely be [image](https://schema.org/image) (itemprop='image') rather that URL.</i>  
+<i>However, if an image is fully described as an [ImageObject](https://schema.org/ImageObject) the property would likely be [image](https://schema.org/image) (itemprop='image') rather than url.</i>  
 
 
 Save and upload your new Template and test again with the [Structured Data Testing Tool](https://developers.google.com/structured-data/testing-tool/)
