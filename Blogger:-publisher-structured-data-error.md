@@ -19,8 +19,8 @@ Open the new copy with a text editor
       <div itemprop='logo' itemscope='itemscope' itemtype='https://schema.org/ImageObject'>
         <!-- THE FOLLOWING URL WILL FAIL -- CHANGE IT -->
         <meta itemprop='url' content='http://www.myOrganization.com/OrgImage.png'/> 
-        <meta itemprop='width' content='600'/>
-        <meta itemprop='height' content='60'/> <!-- Logos should be no wider than 600px, and no taller than 60px.-->
+        <meta itemprop='width' content='600'/> <!-- Logos should be no wider than 600px. -->
+        <meta itemprop='height' content='60'/> <!-- and no taller than 60px.-->
       </div>
       <meta itemprop='name' expr:content='data:blog.title'/>
     </div>
