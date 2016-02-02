@@ -1,4 +1,4 @@
->A value for the image field is required.
+>A value for the <b>image</b> field is required.
 
 <h2>Instructions:</h2>
 Download your working Blogger template.<br/> 
