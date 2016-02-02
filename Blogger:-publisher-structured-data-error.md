@@ -29,7 +29,7 @@ Open the new copy with a text editor
 <i>This code can be repeated within the mobile-post includable section</i>
  
 <h5>Explanation:</h5>
-The Schema [Organization](https://schema.org/Organization) and [image](https://schema.org/image)  (sub-property) [logo] is required by [Rich Snippets](https://developers.google.com/structured-data/rich-snippets/?hl=en).
+The Schema [Organization](https://schema.org/Organization) and [image](https://schema.org/image)  (sub-property) [logo](https://schema.org/logo) is required by [Rich Snippets](https://developers.google.com/structured-data/rich-snippets/?hl=en).
 
 Schema hierarchy nesting (<b>this is not code</b>)
 ~~~
