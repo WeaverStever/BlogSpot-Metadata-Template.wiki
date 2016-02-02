@@ -17,7 +17,7 @@ Open the new copy with a text editor
 ~~~
     <div itemprop='publisher' itemscope='itemscope' itemtype='https://schema.org/Organization'>
       <div itemprop='logo' itemscope='itemscope' itemtype='https://schema.org/ImageObject'>
-        <!-- Schema Mods: THE FOLLOWING URL WILL FAIL -- CHANGE IT -->
+        <!-- Schema Mods: THE FOLLOWING URL WILL FAIL - CHANGE IT -->
         <meta itemprop='url' content='http://www.myOrganization.com/OrgImage.png'/> 
         <meta itemprop='width' content='600'/> <!-- Logos should be no wider than 600px. -->
         <meta itemprop='height' content='60'/> <!-- and no taller than 60px.-->
