@@ -5,7 +5,7 @@ Download your working Blogger template.<br/>
 Create a new copy for editing.<br/>
 Open the new copy with a text editor and search for all instances of class='post-title entry-title'<br/>
 
-The code should appear in two places, change itemprop='name' to itemprop='headline'
+The code ('post-title entry-title') should appear in two places, change itemprop='name' to itemprop='headline'
 
 <b> Original code:</b>
 ~~~
