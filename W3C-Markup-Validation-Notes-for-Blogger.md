@@ -27,9 +27,7 @@ The name attribute appears to be discontinued.  My observations so far are that 
 On the Simple Template, PlusOne can be disabled.
  
     **Before:**
-    <b:if cond='data:top.showPlusOne'>
-      <div class='goog-inline-block google-plus-share-container'><data:post.googlePlusShareTag/></div>
-    </b:if>
+    <b:if cond='data:top.showPlusOne'><div class='goog-inline-block google-plus-share-container'>data:post.googlePlusShareTag/></div></b:if>
     
     **After:**
     <!-- Don't show PlusOne button in blogposting footers
