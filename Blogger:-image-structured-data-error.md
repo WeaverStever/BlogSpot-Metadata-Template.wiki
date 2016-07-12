@@ -25,7 +25,7 @@ End Commented code -->
 
     <div itemprop='image' itemscope='itemscope' itemtype='https://schema.org/ImageObject'>
       <b:if cond='data:post.firstImageUrl'>
-        <img style='display:none;' expr:src='data:post.firstImageUrl'/>
+        <img style='display:none;' expr:src='data:post.firstImageUrl' alt='Textual description of firstImageUrl'/>
         <meta itemprop='image' expr:content='data:post.firstImageUrl'/>
       </b:if>
       <meta itemprop='width' content='800'/> <!--Images should be at least 696 pixels wide.-->
