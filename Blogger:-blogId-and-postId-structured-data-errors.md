@@ -13,12 +13,15 @@ Open the new copy in a text editor and search for all instances of itemprop='blo
      <meta expr:content='data:blog.blogId' itemprop='blogId'/>
      <meta expr:content='data:post.id' itemprop='postId'/>
 ~~~
-<b>Can be commented (or deleted), so that the lines of code are not executed:</b>
+<b>Updated code:</b>
 ~~~
    <!-- Commented section
      <meta expr:content='data:blog.blogId' itemprop='blogId'/>
      <meta expr:content='data:post.id' itemprop='postId'/>
     End Commented section -->
+           
+    <meta expr:content='data:blog.blogId'/>
+    <meta expr:content='data:post.id'/>
 ~~~
 
 Save and upload your new Template and test again with the [Structured Data Testing Tool](https://developers.google.com/structured-data/testing-tool/)
